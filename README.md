@@ -11,6 +11,7 @@ FluentL 是一套用 Rust 实现的 LBM（格子玻尔兹曼）流体仿真软�
 | 平台 | 格式 | 说明 |
 | --- | --- | --- |
 | Windows x64 | `.msi` | 桌面端安装包 |
+| Linux x86_64 | `.AppImage` | 桌面端 AppImage（Ubuntu 22.04+，可执行后直接运行） |
 | Android | `.apk` | 移动端安装包（arm64-v8a / x86_64） |
 | Android | `.apk.idsig` | APK 签名校验文件（配合 APK 使用） |
 
